@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNR Group | Nemani & Fitico Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        .font-fira { font-family: 'Fira Sans', sans-serif; }
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        .brand-blue { color: #071D49; }
+        .bg-brand-blue { background-color: #071D49; }
+        .brand-red { color: #C10016; }
+        .bg-brand-red { background-color: #C10016; }
+        html { scroll-behavior: smooth; }
+        .hidden-site { display: none; }
+    </style>
+</head>
+<body class="bg-gray-100 font-fira">
+
+    <div class="fixed top-24 left-6 z-[100] flex flex-col gap-2 p-2 bg-white/90 backdrop-blur shadow-2xl rounded-2xl border border-gray-200">
+        <button onclick="showSite('nemani')" id="btn-nemani" class="px-4 py-2 rounded-xl text-[10px] font-bold uppercase tracking-widest transition-all bg-stone-800 text-white">
+            Nemani (Heritage)
+        </button>
+        <button onclick="showSite('fitico')" id="btn-fitico" class="px-4 py-2 rounded-xl text-[10px] font-bold uppercase tracking-widest transition-all text-gray-400 hover:text-black">
+            Fitico (Modern)
+        </button>
+    </div>
+
+    <main id="site-nemani" class="bg-[#FAF9F6] text-stone-900">
+        <header class="sticky top-0 z-50 bg-[#FAF9F6]/95 border-b border-stone-200 backdrop-blur-sm">
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                <span class="font-playfair text-3xl italic font-bold text-stone-800">Nemani</span>
+                <nav class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-stone-500">
+                    <a href="#n-story" class="hover:text-stone-900">Our Story</a>
+                    <a href="#n-collection" class="hover:text-stone-900">Collection</a>
+                    <a href="#n-dealer" class="px-4 py-2 border border-stone-800 rounded-full hover:bg-stone-800 hover:text-white transition-all">Become a Dealer</a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="py-24 px-6 text-center bg-[#F2ECE4]">
+            <h1 class="font-playfair text-5xl md:text-7xl font-bold mb-6 italic">Legacy in Every Detail.</h1>
+            <p class="max-w-2xl mx-auto text-lg text-stone-600 mb-10 italic">The name India’s hardware industry has trusted for 40 years. Built for strength, designed for life.</p>
+            <a href="#n-collection" class="inline-block px-10 py-4 bg-stone-800 text-white rounded-full font-bold uppercase text-xs tracking-widest">View the Collection</a>
+        </section>
+
+        <section id="n-story" class="py-24 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="bg-stone-200 h-96 rounded-3xl flex items-center justify-center italic text-stone-400">
+                [Archive Image: Founders 1986]
+            </div>
+            <div>
+                <h2 class="font-playfair text-4xl mb-6">40 Years of Excellence</h2>
+                <p class="text-stone-600 leading-relaxed mb-6">What started as a vision in 1986 has grown into a family legacy. Nemani Hardware represents values of durability and reliability passed down through generations.</p>
+                <div class="h-1 w-20 bg-stone-800"></div>
+            </div>
+        </section>
+
+        <section id="n-collection" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="font-playfair text-4xl text-center mb-16">The Heritage Collection</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div class="p-8 border border-stone-100 rounded-2xl text-center hover:shadow-lg transition-all">
+                        <div class="h-40 bg-stone-50 mb-4 rounded-xl"></div>
+                        <h4 class="font-bold uppercase tracking-widest text-sm">Classic Hinges</h4>
+                    </div>
+                    <div class="p-8 border border-stone-100 rounded-2xl text-center hover:shadow-lg transition-all">
+                        <div class="h-40 bg-stone-50 mb-4 rounded-xl"></div>
+                        <h4 class="font-bold uppercase tracking-widest text-sm">Security Locks</h4>
+                    </div>
+                    <div class="p-8 border border-stone-100 rounded-2xl text-center hover:shadow-lg transition-all">
+                        <div class="h-40 bg-stone-50 mb-4 rounded-xl"></div>
+                        <h4 class="font-bold uppercase tracking-widest text-sm">Door Handles</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="n-dealer" class="py-24 bg-stone-900 text-white">
+            <div class="max-w-4xl mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-4xl mb-4">Join the Dealer Network</h2>
+                    <p class="text-stone-400">Download the Full Legacy Collection Catalog</p>
+                </div>
+                <form class="grid md:grid-cols-2 gap-4 text-stone-900">
+                    <input type="text" placeholder="Shop Name" class="p-4 rounded-xl" required>
+                    <input type="text" placeholder="GST Number" class="p-4 rounded-xl">
+                    <input type="text" placeholder="Operating Area" class="p-4 rounded-xl" required>
+                    <input type="number" placeholder="Years in Business" class="p-4 rounded-xl">
+                    <textarea placeholder="Current pain points with suppliers?" class="md:col-span-2 p-4 rounded-xl h-32"></textarea>
+                    <button class="md:col-span-2 py-5 bg-[#D4AF37] text-white font-bold uppercase tracking-widest rounded-xl">Submit & Download Catalog</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="py-12 text-center border-t border-stone-200">
+            <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-stone-400">© 2026 Nemani Hardware | Part of BNR Group</p>
+        </footer>
+    </main>
+
+    <main id="site-fitico" class="hidden-site bg-white text-[#071D49]">
+        <header class="sticky top-0 z-50 bg-white/95 border-b border-gray-100 backdrop-blur-sm">
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                <span class="text-2xl font-medium tracking-tight">fitico<span class="text-[#C10016]">.</span></span>
+                <nav class="hidden md:flex space-x-10 text-xs font-medium uppercase tracking-widest">
+                    <a href="#f-look" class="hover:text-red-600">Lookbook</a>
+                    <a href="#f-arch" class="hover:text-red-600">Partners</a>
+                    <a href="#f-cat" class="px-6 py-2 bg-brand-blue text-white rounded-full">Get Style Guide</a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="h-[80vh] flex flex-col justify-center items-center text-center px-6">
+            <h1 class="text-6xl md:text-8xl font-medium tracking-tighter mb-6">DESIGN FOR<br/><span class="text-brand-red">LIFESTYLE.</span></h1>
+            <p class="max-w-xl mx-auto text-lg text-gray-500 mb-10">Smart security and modern aesthetics for the next generation of homes.</p>
+            <a href="#f-cat" class="px-12 py-5 bg-brand-blue text-white font-medium uppercase text-xs tracking-[0.2em]">Explore Style Guide</a>
+        </section>
+
+        <section id="f-look" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-4xl font-medium mb-12">Lifestyle Lookbook</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="aspect-video bg-gray-200 rounded-3xl overflow-hidden relative group">
+                        <div class="absolute inset-0 bg-brand-blue/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <div class="aspect-video bg-gray-200 rounded-3xl"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="f-cat" class="py-24 text-center bg-brand-blue text-white">
+            <div class="max-w-xl mx-auto px-6">
+                <h2 class="text-4xl font-medium mb-10">Get the Fitico Style Guide</h2>
+                <form class="space-y-4 text-black">
+                    <input type="text" placeholder="Name" class="w-full p-4 rounded-full border-none">
+                    <input type="email" placeholder="Email" class="w-full p-4 rounded-full border-none">
+                    <button class="w-full py-5 bg-brand-red text-white font-medium uppercase tracking-widest rounded-full">Get My Style Guide</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="py-24 border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+                <span class="text-xl font-medium">fitico</span>
+                <div class="flex space-x-8 text-gray-400 uppercase text-[10px] font-bold tracking-widest">
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                </div>
+                <p class="text-[10px] font-bold uppercase tracking-widest text-gray-300">No Google Maps required for this brand.</p>
+            </div>
+        </footer>
+    </main>
+
+    <a href="#" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center shadow-2xl z-50 hover:scale-110 transition-transform">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.27 9.27 0 01-4.487-1.159l-.322-.19-3.324.87 0.886-3.243-.209-.333a9.24 9.24 0 01-1.417-4.88c0-5.103 4.154-9.257 9.261-9.257 2.473 0 4.797.962 6.543 2.709 1.748 1.748 2.71 4.072 2.71 6.541 0 5.104-4.154 9.259-9.262 9.259m9.907-18.067C19.982 1.517 17.308 0 14.446 0 8.562 0 3.774 4.787 3.774 10.67c0 1.879.493 3.715 1.432 5.348L0 24l8.173-2.144c1.562.853 3.321 1.304 5.109 1.304l0.005 0c5.881 0 10.67-4.787 10.67-10.67 0-2.842-1.107-5.513-3.111-7.518"/></svg>
+    </a>
+
+    <script>
+        function showSite(site) {
+            const nemani = document.getElementById('site-nemani');
+            const fitico = document.getElementById('site-fitico');
+            const btnNemani = document.getElementById('btn-nemani');
+            const btnFitico = document.getElementById('btn-fitico');
+
+            if(site === 'nemani') {
+                nemani.classList.remove('hidden-site');
+                fitico.classList.add('hidden-site');
+                btnNemani.className = 'px-4 py-2 rounded-xl text-[10px] font-bold uppercase tracking-widest transition-all bg-stone-800 text-white';
+                btnFitico.className = 'px-4 py-2 rounded-xl text-[10px] font-bold uppercase tracking-widest transition-all text-gray-400 hover:text-black';
+            } else {
+                fitico.classList.remove('hidden-site');
+                nemani.classList.add('hidden-site');
+                btnFitico.className = 'px-4 py-2 rounded-xl text-[10px] font-bold uppercase tracking-widest transition-all bg-brand-blue text-white';
+                btnNemani.className = 'px-4 py-2 rounded-xl text-[10px] font-bold uppercase tracking-widest transition-all text-gray-400 hover:text-black';
+            }
+        }
+    </script>
+</body>
+</html>
